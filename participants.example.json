@@ -1,0 +1,63 @@
+{
+  "evenement": {
+    "annee": 2026,
+    "budget": "moins de 30 €",
+    "quand": "le 25 décembre au matin",
+    "ou": "à Meyssac",
+    "organisateur": "Alice",
+    "interdire_echanges_a_deux": true
+  },
+  "participants": [
+    {
+      "nom": "Alice",
+      "email": "alice@example.com",
+      "exclus": [
+        "Bruno"
+      ],
+      "image": "gangster.jpg"
+    },
+    {
+      "nom": "Bruno",
+      "email": "bruno@example.com",
+      "exclus": [
+        "Alice"
+      ],
+      "image": "greves.jpg"
+    },
+    {
+      "nom": "Chloé",
+      "email": "chloe@example.com",
+      "exclus": [
+        "Alice"
+      ],
+      "enfant": true,
+      "prenom_dans_objet": true,
+      "image": "meyssac-assistance.jpg"
+    },
+    {
+      "nom": "David",
+      "email": "david@example.com",
+      "exclus": [
+        "Emma"
+      ],
+      "image": "gangster.jpg"
+    },
+    {
+      "nom": "Emma",
+      "email": "emma@example.com",
+      "exclus": [
+        "David"
+      ],
+      "image": "greves.jpg"
+    },
+    {
+      "nom": "Félix",
+      "email": "felix@example.com",
+      "exclus": [
+        "Emma"
+      ],
+      "enfant": true,
+      "image": "mougins.jpg"
+    }
+  ]
+}

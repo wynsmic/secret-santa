@@ -1,0 +1,5 @@
+.env
+tirage.secret
+apercu.html
+__pycache__/
+participants.json
